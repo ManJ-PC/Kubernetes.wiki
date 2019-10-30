@@ -39,9 +39,17 @@ Perform a reflected XSS attack with <iframe src="javascript:alert(`xss`)">. (Thi
 
 * atividades extra-curricculares inerentes ao próprio curso e modelo para outros cursos e manter as atividades extra-curriculares e custou muito as muitas pessoas.  Existe pretensão de fechar e .. pedir para :  
 
-vias de trabalho para os testes e divertir com moderação,.. segue no facebook.
-Semana para tudo, gestão de tempo e transmitir e fundamental para um estudante de Engenharia, ir a tudo.
 
-pasar por isso,.. 
+* vias de trabalho para os testes e divertir com moderação,.. segue no facebook.
+* Semana para tudo, gestão de tempo e transmitir e fundamental para um estudante de Engenharia, ir a tudo.
 
+passar por isso,..  e novas competências adicionais e transversais e direção da FEUP, pensa assim.
+Face de desaparecimento e 2021 e em funcionamento os cursos de substituição, A3C e estão incluídos as competências de transversais e formações que tem. A frequentar e por causa de mobilidades, tem BEST e com a EBEC e vê créditado para suplemento de diploma etc  (voluntariado) - sumplemento a diploma etc e obrigatório. Em módulos or whatever e leque variado de atividades , aquilo que querem e ..Negociado e creditado com antecedência.
+Reconhecimento formal e mais uma razão para as actividades se mantenham (chama vida).
+
+Miguel Duarte <- Núcleo ...
+
+Separar técnica: mais técnico e empresarial  
+
+sessão de pitch , etc e visitas em empresas de informática e componentes positivas
 	
