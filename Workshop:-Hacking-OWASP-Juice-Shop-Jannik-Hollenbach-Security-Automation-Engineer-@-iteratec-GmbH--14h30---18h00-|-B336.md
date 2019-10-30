@@ -37,5 +37,11 @@ Perform a reflected XSS attack with <iframe src="javascript:alert(`xss`)">. (Thi
 
 * tenta at. força bruta <- decifrar.  
 
+* atividades extra-curricculares inerentes ao próprio curso e modelo para outros cursos e manter as atividades extra-curriculares e custou muito as muitas pessoas.  Existe pretensão de fechar e .. pedir para :  
+
+vias de trabalho para os testes e divertir com moderação,.. segue no facebook.
+Semana para tudo, gestão de tempo e transmitir e fundamental para um estudante de Engenharia, ir a tudo.
+
+pasar por isso,.. 
 
 	
