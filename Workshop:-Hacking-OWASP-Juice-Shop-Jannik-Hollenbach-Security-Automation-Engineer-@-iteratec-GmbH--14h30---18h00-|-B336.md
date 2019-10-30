@@ -32,6 +32,10 @@ Please bring the following prerequisites to this workshop:
 Reflected XSS
 Perform a reflected XSS attack with <iframe src="javascript:alert(`xss`)">. (This challenge is not available on Docker!)
 
+* Detonator : VM para abrir documents etc,
+* ransomware import random criptograficamente é mau (seed do sistema atual)
+
+* tenta at. força bruta <- decifrar.  
 
 
 	
